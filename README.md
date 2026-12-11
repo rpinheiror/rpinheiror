@@ -14,6 +14,7 @@ Through my studies, I've worked with:
 - C
 - HTML
 - JavaScript
+- Kotlin
 
 ## 🚀 Interests
 
